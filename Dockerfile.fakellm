@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: Apache-2.0
 # fakellm image: CGO-free, distroless/static, non-root. Base images pinned by digest.
-FROM golang:1.27-bookworm@sha256:21ade014faf952365b9ecbd8dbdb87176fbacb82fac9fb132d9f2a7b8cc3f132 AS build
+FROM golang:1.27-bookworm@sha256:d4287285014a0f2664e06158c254c19ac707abbdc2120e66cf6a5b6b6d29ed8f AS build
 ARG VERSION=dev
 ARG COMMIT=unknown
 WORKDIR /src
